@@ -1,5 +1,5 @@
 # Contributing
 Danica - Mostly Art and Integration <br>
-Eng - Mostly integration
-Caleb - Breadboard development 
+Eng - Mostly integration<br>
+Caleb - Breadboard development<br> 
 Leo - Platform development 
